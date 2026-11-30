@@ -1,11 +1,9 @@
 pre-commit:
-  commands:
-    lint:
+  jobs:
+    - name: lint
       glob: "*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}"
       run: pnpm exec oxlint --fix --no-error-on-unmatched-pattern {staged_files}
       stage_fixed: true
-      priority: 1
-    format:
+    - name: format
       run: pnpm exec oxfmt --write --no-error-on-unmatched-pattern {staged_files}
       stage_fixed: true
-      priority: 2
