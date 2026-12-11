@@ -21,7 +21,7 @@ export const people = createCollection({
 			jsx: true,
 			remarkPlugins: [withGfm],
 		});
-		const module = context.createJavaScriptImport<MDXContent>(String(output));
-		return { id: item.id, content: module, metadata };
+		const mdxModule = context.createJavaScriptImport<MDXContent>(String(output));
+		return { id: item.id, content: mdxModule, metadata };
 	},
 });
