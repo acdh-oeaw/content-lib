@@ -1,5 +1,5 @@
 {
-	"$schema": "https://www.schemastore.org/tsconfig",
+	"$schema": "https://www.schemastore.org/tsconfig.json",
 	"extends": "@acdh-oeaw/tsconfig",
 	"compilerOptions": {
 		"jsx": "react-jsx",
