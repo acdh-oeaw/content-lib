@@ -1,31 +1,16 @@
 {
+	"$schema": "https://www.schemastore.org/package.json",
 	"name": "@acdh-oeaw/content-lib",
 	"version": "0.2.0",
 	"license": "MIT",
 	"repository": {
 		"url": "https://github.com/acdh-oeaw/content-lib"
 	},
-	"type": "module",
-	"engines": {
-		"node": "^22 || ^24 || ^26"
-	},
-	"devEngines": {
-		"runtime": {
-			"name": "node",
-			"version": "^26",
-			"onFail": "download"
-		},
-		"packageManager": {
-			"name": "pnpm",
-			"version": "12.21.0",
-			"onFail": "download"
-		}
-	},
-	"packageManager": "pnpm@12.21.0",
-	"sideEffects": false,
 	"files": [
 		"dist"
 	],
+	"type": "module",
+	"sideEffects": false,
 	"exports": {
 		".": "./dist/index.mjs"
 	},
@@ -36,9 +21,9 @@
 		"lint:check": "oxlint .",
 		"lint:fix": "oxlint --fix .",
 		"prepublishOnly": "run-s build",
-		"types:check": "tsc --noEmit",
 		"test": "vitest run",
-		"test:watch": "vitest"
+		"test:watch": "vitest",
+		"types:check": "tsc --noEmit"
 	},
 	"dependencies": {
 		"@acdh-oeaw/lib": "catalog:",
@@ -56,5 +41,15 @@
 		"tsdown": "catalog:",
 		"typescript": "catalog:",
 		"vitest": "catalog:"
+	},
+	"devEngines": {
+		"runtime": {
+			"name": "node",
+			"version": "^26.15.0",
+			"onFail": "download"
+		}
+	},
+	"engines": {
+		"node": ">=22"
 	}
 }

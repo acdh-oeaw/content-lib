@@ -20,17 +20,14 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # Installs pnpm and the node.js version from `devEngines.runtime`.
       - name: Setup pnpm and Node.js
         uses: pnpm/setup@v3
         with:
           cache: true
-          install: false
-
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
+          require-lockfile: true
 
       - name: Format
         run: pnpm run format:check
