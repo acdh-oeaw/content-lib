@@ -33,7 +33,7 @@ export const empty = createCollection({
 		);
 		const metadata = data.metadata;
 		const content = String(vfile);
-		const module = context.createJavaScriptImport<MDXContent>(content);
-		return { content: module, metadata, id: item.id };
+		const mdxModule = context.createJavaScriptImport<MDXContent>(content);
+		return { content: mdxModule, metadata, id: item.id };
 	},
 });
