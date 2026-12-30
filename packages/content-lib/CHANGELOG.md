@@ -1,5 +1,13 @@
 # @acdh-oeaw/content-lib
 
+## 0.2.1
+
+### Patch Changes
+
+- [#53](https://github.com/acdh-oeaw/content-lib/pull/53)
+  [`24892c5`](https://github.com/acdh-oeaw/content-lib/commit/24892c5fdcf19d6a626cffef2d7b8260e72d239a)
+  Thanks [@stefanprobst](https://github.com/stefanprobst)! - include readme in published package
+
 ## 0.2.0
 
 ### Minor Changes
